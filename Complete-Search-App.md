@@ -1,9 +1,10 @@
 Creating Search app
 ---------------------
-create a search at the same lebel of your project (myproj/search) 
-....myproj
-.
-....seaarch
+**create a search app at the same lebel of your project (myproj/search)** 
+
+**....myproj**
+**.**
+**....seaarch**
 
 ```python
 django-admin startapp search
@@ -11,7 +12,7 @@ django-admin startapp search
 
 Register app to settings
 ------------------------
-myproj/settings.py
+**myproj/settings.py**
 
 ```python
 INSTALLED_APPS = [
@@ -142,7 +143,7 @@ Create Custom Query and Model manager
 **Now it's time to create custom query and model manager for better handle**
 **products/models.py**
 
-```
+```python
 import os
 import random
 from django.db.models import Q   # importing for search look-up

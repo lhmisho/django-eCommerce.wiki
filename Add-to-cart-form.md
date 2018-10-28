@@ -21,6 +21,7 @@ Including cart form with product_details page
         </div>
         <!-- adding cart form  -->
         <div class="col-12 col-md-6">
+            <!-- here we passing product=object and cart=cart so that we can use both object -->
             {% include 'products/snippets/update_cart.html' with product=object cart=cart%}
         </div>
     </div>

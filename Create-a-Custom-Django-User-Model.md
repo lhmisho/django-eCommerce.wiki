@@ -1,11 +1,9 @@
 # 1. Create a new app
--------------------
 ```python
 python manage.py startapp accounts
 ```
 
 # 2. Create the Custom User Model in models.py
---------------------------------------------
 https://docs.djangoproject.com/en/1.11/topics/auth/customizing/#a-full-example (django example)
 ```python
 # accounts.models.py
@@ -68,7 +66,6 @@ class User(AbstractBaseUser):
 So what's the USERNAME_FIELD exactly? Well that's how Django is going to recognize this user. It replaces the built-in username field for whatever you designate. In this case, we said it was the email. So that's what we'll use.
 
 # 3. Create the User model manager
---------------------------------
 Django has built-in methods for the User Manager. We have to customize them in order to make our custom user model work correctly.
 ```python
 class UserManager(BaseUserManager):
@@ -120,7 +117,6 @@ class User(AbstractBaseUser): # from step 2
     objects = UserManager()
 ```
 # 4. Update settings module (aka settings.py):
--------------------------------------------
 First, run:
 
 ```python
